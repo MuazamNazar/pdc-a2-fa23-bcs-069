@@ -1,0 +1,11 @@
+{
+  "student_id": "FA23-BCS-069",
+  "name": "MUHAMMAD MUAZIM NAZAR",
+  "seed": 1566553329,
+  "dataset": "dansbecker/food-101",
+  "train_frac": 0.7,
+  "test_frac": 0.2,
+  "reserved_frac": 0.1,
+  "github_repo": "pdc-a2-fa23-bcs-069",
+  "dockerhub_repo": "fa23-bcs-069-food101"
+}
