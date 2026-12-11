@@ -1,0 +1,16 @@
+{
+  "id": "muazamnazar/pdc-assignment-02-automation",
+  "title": "PDC Assignment 02 Automation - FA23-BCS-069",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "muazamnazar/food101-batches",
+    "muazamnazar/food101-checkpoints"
+  ],
+  "kernel_sources": []
+}
